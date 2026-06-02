@@ -52,7 +52,7 @@ export function About() {
 
             <div className="col-span-2 glass-blue rounded-xl p-5 border border-blue-500/15">
               <p className="text-sm font-code text-blue-300 leading-relaxed">
-                <span className="text-muted">// Currently working on</span>
+              <span className="text-muted">Currently working on</span>
                 <br />
                 <span className="text-white">System Design</span> +{" "}
                 <span className="text-white">Advanced Spring Boot</span> +{" "}
